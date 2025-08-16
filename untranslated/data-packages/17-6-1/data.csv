@@ -1,0 +1,83 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2006,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.01059
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.02991
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.05103
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.0614
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.07532
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.11998
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.12096
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.11517
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.14342
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.16035
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.17046
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.21885
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.24171
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.23415
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.22739
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.20656
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.19778
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2022,,0.11362
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2022,,0.12374
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2022,,0.08759
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2022,,0.1574
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2022,,0.02446
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2022,,0.02274
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2022,,0.01634
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2022,,0.01955
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.04281
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.0448
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.12956
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.06694
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.12841
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.12994
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.12575
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.10808
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.00393
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.00192
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.0017
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.01738
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.08128
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.08121
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.06447
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,508,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.07016
+2006,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",2201.0
+2007,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",6367.0
+2008,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",11135.0
+2009,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",13748.0
+2010,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",17323.0
+2011,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",28374.0
+2012,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",29438.0
+2013,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",28852.0
+2014,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",36985.0
+2015,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",42570.0
+2016,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",46599.0
+2017,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",61641.0
+2018,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",70142.0
+2019,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",69975.0
+2020,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",70000.0
+2021,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",65495.0
+2022,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,None,NUMBER,2025-03-24T00:00:00,2022,"The number of subscribers are from TDM, Teledata, IS, Movitel and TVCabo. Most of the subscriptions are related to connection and from that link there are more users.",64589.0
+2015,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2022,ADSL TDM subscribers as well TV Cabo,30163.0
+2016,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2022,ADSL TDM subscribers as well TV Cabo,33828.0
+2017,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2022,ADSL TDM subscribers as well TV Cabo,24672.0
+2018,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2022,ADSL TDM subscribers as well TV Cabo,45676.0
+2019,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2022,ADSL TDM subscribers as well TV Cabo,7310.0
+2020,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2022,ADSL TDM subscribers as well TV Cabo,7000.0
+2021,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2022,ADSL TDM subscribers as well TV Cabo,5182.0
+2022,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2022,ADSL TDM subscribers as well TV Cabo,6383.0
+2015,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2022,"This includes EVDO, Cable modem, FTTH as well as other ISPs.",11364.0
+2016,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2022,"This includes EVDO, Cable modem, FTTH as well as other ISPs.",12246.0
+2017,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2022,"This includes EVDO, Cable modem, FTTH as well as other ISPs.",36491.0
+2018,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2022,"This includes EVDO, Cable modem, FTTH as well as other ISPs.",19424.0
+2019,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2022,"This includes EVDO, Cable modem, FTTH as well as other ISPs.",38374.0
+2020,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2022,"This includes EVDO, Cable modem, FTTH as well as other ISPs.",40000.0
+2021,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2022,"This includes EVDO, Cable modem, FTTH as well as other ISPs.",39871.0
+2022,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2022,"This includes EVDO, Cable modem, FTTH as well as other ISPs.",35294.0
+2015,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Dedicated Internet from fixed provider,1043.0
+2016,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Dedicated Internet from fixed provider,525.0
+2017,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Dedicated Internet from fixed provider,478.0
+2018,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Dedicated Internet from fixed provider,5042.0
+2019,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Dedicated Internet from fixed provider,24291.0
+2020,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Dedicated Internet from fixed provider,25000.0
+2021,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Dedicated Internet from fixed provider,20442.0
+2022,A,0,Autoridade Reguladora das Comunicações de Moçambique,IT_NET_BBNDN,508,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Dedicated Internet from fixed provider,22912.0

@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2002,A,0,Source: calculation based on household survey by poverty team of MOZ,"Poverty and Inequality Platform, World Bank",SI_POV_NAHC,508,PT,2025-08-11T00:00:00,2019,60.3
+2008,A,0,Source: calculation based on household survey by poverty team of MOZ,"Poverty and Inequality Platform, World Bank",SI_POV_NAHC,508,PT,2025-08-11T00:00:00,2019,58.7
+2014,A,0,Source: calculation based on household survey by poverty team of MOZ,"Poverty and Inequality Platform, World Bank",SI_POV_NAHC,508,PT,2025-08-11T00:00:00,2019,48.4
+2019,A,0,Source: calculation based on household survey by poverty team of MOZ,"Poverty and Inequality Platform, World Bank",SI_POV_NAHC,508,PT,2025-08-11T00:00:00,2019,62.8

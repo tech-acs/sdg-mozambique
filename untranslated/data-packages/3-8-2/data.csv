@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2002,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mozambique - Inquerito sobre Orcamento Familiar 2019,SH_XPD_EARN10,508,PT,2024-12-03T00:00:00,2019,0.83
+2008,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mozambique - Inquerito sobre Orcamento Familiar 2019,SH_XPD_EARN10,508,PT,2024-12-03T00:00:00,2019,1.19
+2014,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mozambique - Inquerito sobre Orcamento Familiar 2019,SH_XPD_EARN10,508,PT,2024-12-03T00:00:00,2019,1.61
+2019,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mozambique - Inquerito sobre Orcamento Familiar 2019,SH_XPD_EARN10,508,PT,2024-12-03T00:00:00,2019,3.58
+2002,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mozambique - Inquerito sobre Orcamento Familiar 2019,SH_XPD_EARN25,508,PT,2024-12-03T00:00:00,2019,0.05
+2008,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mozambique - Inquerito sobre Orcamento Familiar 2019,SH_XPD_EARN25,508,PT,2024-12-03T00:00:00,2019,0.31
+2014,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mozambique - Inquerito sobre Orcamento Familiar 2019,SH_XPD_EARN25,508,PT,2024-12-03T00:00:00,2019,0.4
+2019,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Mozambique - Inquerito sobre Orcamento Familiar 2019,SH_XPD_EARN25,508,PT,2024-12-03T00:00:00,2019,0.97

@@ -1,0 +1,11 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2017,A,0,Aged 16 and older.,ITU estimate.,IT_MOB_OWN,508,None,PT,2025-03-06T00:00:00,2023,31.4
+2019,A,0,Aged 16 and older.,ITU estimate.,IT_MOB_OWN,508,None,PT,2025-03-06T00:00:00,2023,45.0
+2020,A,0,Aged 16 and older.,ITU estimate.,IT_MOB_OWN,508,None,PT,2025-03-06T00:00:00,2023,53.9
+2021,A,0,Aged 16 and older.,ITU estimate.,IT_MOB_OWN,508,None,PT,2025-03-06T00:00:00,2023,64.5
+2022,A,0,Aged 16 and older.,ITU estimate.,IT_MOB_OWN,508,None,PT,2025-03-06T00:00:00,2023,77.3
+2023,A,0,Aged 16 and older.,ITU estimate.,IT_MOB_OWN,508,None,PT,2025-03-06T00:00:00,2023,78.2
+2017,A,0,Aged 16 and older.,Inquérito aos Utilizadores de Telefonia Movel Celular (INE/INMC),IT_MOB_OWN,508,F,PT,2025-03-06T00:00:00,2022,26.4
+2022,A,0,Aged 16 and older.,Inquérito aos Utilizadores de Telefonia Movel Celular (INE/INMC),IT_MOB_OWN,508,F,PT,2025-03-06T00:00:00,2022,58.8
+2017,A,0,Aged 16 and older.,Inquérito aos Utilizadores de Telefonia Movel Celular (INE/INMC),IT_MOB_OWN,508,M,PT,2025-03-06T00:00:00,2022,36.8
+2022,A,0,Aged 16 and older.,Inquérito aos Utilizadores de Telefonia Movel Celular (INE/INMC),IT_MOB_OWN,508,M,PT,2025-03-06T00:00:00,2022,98.6

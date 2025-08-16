@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2011,A,0,Based on both users and non-users of contraceptive,"DHS 2022-2023. UNFPA Global Database, 2025.",SH_FPL_INFM,508,F,Y15T49,PT,2025-03-10T00:00:00,2022-2023,49.1
+2023,A,0,Based on both users and non-users of contraceptive,"DHS 2022-2023. UNFPA Global Database, 2025.",SH_FPL_INFM,508,F,Y15T49,PT,2025-03-10T00:00:00,2022-2023,30.9
+2011,A,0,Based on both users and non-users of contraceptive,"DHS 2022-2023. UNFPA Global Database, 2025.",SH_FPL_INFMCU,508,F,Y15T49,PT,2025-03-10T00:00:00,2022-2023,84.7
+2023,A,0,Based on both users and non-users of contraceptive,"DHS 2022-2023. UNFPA Global Database, 2025.",SH_FPL_INFMCU,508,F,Y15T49,PT,2025-03-10T00:00:00,2022-2023,66.8
+2011,A,0,Based on both users and non-users of contraceptive,"DHS 2022-2023. UNFPA Global Database, 2025.",SH_FPL_INFMRH,508,F,Y15T49,PT,2025-03-10T00:00:00,2022-2023,77.3
+2023,A,0,Based on both users and non-users of contraceptive,"DHS 2022-2023. UNFPA Global Database, 2025.",SH_FPL_INFMRH,508,F,Y15T49,PT,2025-03-10T00:00:00,2022-2023,69.6
+2011,A,0,Based on both users and non-users of contraceptive,"DHS 2022-2023. UNFPA Global Database, 2025.",SH_FPL_INFMSR,508,F,Y15T49,PT,2025-03-10T00:00:00,2022-2023,67.0
+2023,A,0,Based on both users and non-users of contraceptive,"DHS 2022-2023. UNFPA Global Database, 2025.",SH_FPL_INFMSR,508,F,Y15T49,PT,2025-03-10T00:00:00,2022-2023,46.8
